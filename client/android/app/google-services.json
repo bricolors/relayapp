@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "608254157545",
+    "project_id": "cashclass-2cb41",
+    "storage_bucket": "cashclass-2cb41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608254157545:android:0f65bab9fb901695c44678",
+        "android_client_info": {
+          "package_name": "com.example.client"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkt-05y9P7pVWddxe1a48Db8JClmlbHC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
